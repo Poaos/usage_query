@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build & release artifacts
+dist/
+tools/
+*.AppImage
+*.tar.gz
+AppDir/usr/
+AppDir/ai-quota-monitor.svg
+
+# Local secrets / user configs (never commit)
+*.db
+*.sqlite*
+.env
+ai_quota.json
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/

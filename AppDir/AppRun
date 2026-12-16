@@ -1,0 +1,3 @@
+#!/bin/bash
+HERE="$(dirname "$(readlink -f "$0")")"
+exec python3 "$HERE/usr/share/ai-quota-monitor/src/tray_app.py" "$@"

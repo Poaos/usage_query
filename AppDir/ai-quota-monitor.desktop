@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=AI Quota Monitor
+Comment=Antigravity / Codex / DeepSeek Top Bar Monitor
+Exec=AppRun
+Icon=ai-quota-monitor
+Categories=Utility;System;
+Terminal=false
