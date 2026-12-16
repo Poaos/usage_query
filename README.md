@@ -2,6 +2,10 @@
 
 一个轻量级 Ubuntu / Linux GNOME 桌面顶栏 AI 配额监控工具，聚合展示 **Antigravity**、**Codex (ChatGPT Plus)** 与 **DeepSeek** 的实时配额、重置倒计时、峰谷费率及账户余额。
 
+## 界面预览
+
+![AI Quota Monitor Demo](assets/demo-preview.svg)
+
 ## 核心特性
 
 - **零第三方 pip 依赖**：核心逻辑仅使用 Python 3 标准库 + 系统原生 `GTK 3` / `AppIndicator3`。
